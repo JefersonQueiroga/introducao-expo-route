@@ -2,6 +2,8 @@
 
 # dependencies
 node_modules/
+.pnp.*
+.yarn/*
 
 # Expo
 .expo/
@@ -18,26 +20,50 @@ expo-env.d.ts
 *.key
 *.mobileprovision
 
+# generated native folders
+/ios
+/android
+
 # Metro
 .metro-health-check*
 
-# debug
+# debug / logs
+*.log
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+pnpm-debug.*
+
+# test coverage
+/coverage
+
+# local env files (mantenha um .env.example versionado como modelo)
+.env
+.env.*
+!.env.example
+
+# typescript
+*.tsbuildinfo
+
+# editores / IDEs
+.idea/
+*.iml
+*.swp
 
 # macOS
 .DS_Store
 *.pem
 
-# local env files
-.env*.local
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
-# typescript
-*.tsbuildinfo
+# Linux
+*~
+.directory
+.Trash-*
 
-example
-
-# generated native folders
-/ios
-/android
+# gerado pelo reset-project
+/example
